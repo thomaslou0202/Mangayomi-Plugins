@@ -34,6 +34,10 @@ test('search uses the chosen scope and follows site pagination; empty query brow
  await ext.search('',1,pick(ext,1,'genres/romance_m?sortOrder=MANA'));assert.equal(calls[2],base+'/zh-hant/genres/romance_m?sortOrder=MANA');
  await ext.search('',1,[{state:0,values:[]},{state:0,values:[{value:'https://evil.test/'}]}]);assert.equal(calls[3],base+'/zh-hant/ranking/popular');
 });
+test('a search with no results is an empty list, not an error',async()=>{
+ const r=await load(async url=>reply(url,'<div class="no_data"><p class="description">找不到符合<span>「古風」</span>的搜尋結果。</p></div>')).search('古風',1,[]);
+ assert.equal(r.list.length,0);assert.equal(r.hasNextPage,false);
+});
 test('changed list markup fails instead of returning an empty success',async()=>{
  await assert.rejects(load(async url=>reply(url,'<html>changed</html>')).getPopular(1),/WT-LIST/);
  await assert.rejects(load(async url=>reply(url,'',500)).getPopular(1),/WT-HTTP/);

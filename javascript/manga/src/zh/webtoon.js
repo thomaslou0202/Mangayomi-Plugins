@@ -2,7 +2,7 @@
 const mangayomiSources = [{
     name: "WEBTOON", id: 1827634463, lang: "zh", baseUrl: "https://www.webtoons.com", apiUrl: "",
     iconUrl: "https://webtoons-static.pstatic.net/image/favicon/favicon.ico", typeSource: "single", itemType: 0, isManga: true,
-    sourceCodeLanguage: 1, version: "0.1.0", appMinVerReq: "0.9.9", pkgPath: "manga/src/zh/webtoon.js",
+    sourceCodeLanguage: 1, version: "0.1.1", appMinVerReq: "0.9.9", pkgPath: "manga/src/zh/webtoon.js",
     hasCloudflare: false, isNsfw: false,
     notes: "LINE WEBTOON 繁體中文站：人氣排行、今日更新、原創與 CANVAS 搜尋、類型／星期／完結分類瀏覽、全部免費章節。需付費或快速看的章節不提供。"
 }];
@@ -65,7 +65,7 @@ class DefaultExtension extends MProvider {
             if (!comic || !name || seen.has(comic.id)) continue;
             seen.add(comic.id); list.push({name, link: comic.link, imageUrl: image ? wtImage(image.attr("src")) : ""});
         }
-        if (!list.length && !doc.select(".webtoon_list_wrap, .search_result, .no_result, .section_header").length) throw wtError("LIST", "未辨識到作品清單");
+        if (!list.length && !doc.select(".webtoon_list_wrap, .search_result, .no_result, .no_data, .section_header").length) throw wtError("LIST", "未辨識到作品清單");
         return list;
     }
     async _browse(path, page) {
