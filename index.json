@@ -64,5 +64,27 @@
     "additionalParams": "",
     "sourceCodeLanguage": 1,
     "notes": "LINE WEBTOON 繁體中文站：人氣排行、今日更新、原創與 CANVAS 搜尋、類型／星期／完結分類瀏覽、全部免費章節。需付費或快速看的章節不提供。"
+  },
+  {
+    "name": "nhentai",
+    "id": 1827634464,
+    "baseUrl": "https://nhentai.net",
+    "lang": "zh",
+    "typeSource": "single",
+    "iconUrl": "https://nhentai.net/favicon.png",
+    "dateFormat": "",
+    "dateFormatLocale": "",
+    "isNsfw": true,
+    "hasCloudflare": false,
+    "sourceCodeUrl": "https://raw.githubusercontent.com/thomaslou0202/Mangayomi-Plugins/main/javascript/manga/src/zh/nhentai.js",
+    "apiUrl": "https://nhentai.net/api/v2",
+    "version": "0.1.0",
+    "isManga": true,
+    "itemType": 0,
+    "isFullData": false,
+    "appMinVerReq": "0.9.9",
+    "additionalParams": "",
+    "sourceCodeLanguage": 1,
+    "notes": "nhentai 公開 API：熱門、最新、關鍵字搜尋（可用站方 tag:、artist:、parody:、language: 等語法），輸入編號可直接開啟本子。來源設定可切換預設語言（中文／日文／英文／全部）。"
   }
 ]
