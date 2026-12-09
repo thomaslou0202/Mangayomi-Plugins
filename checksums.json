@@ -59,11 +59,11 @@
     },
     {
       "path": "javascript/novel/src/zh/wenku8.js",
-      "sha256": "b6fb7c08ed444f5cbaf1f3777df57a18c642073839cdf56a9c6fe226a0803c79"
+      "sha256": "4b879e84b86ab5fca18ddd1f3f1cc675dce37100801d34ff1918fdeeba671be3"
     },
     {
       "path": "novel_index.json",
-      "sha256": "552e4835aebd06ac457d843d4bbfd09747270b285d5c0ae5835cadb1aa5e5998"
+      "sha256": "e6c71d28ced85260d5da760640e8c60bd37512bb02a8511ff8caa778bbe29c86"
     },
     {
       "path": "repo.json",
