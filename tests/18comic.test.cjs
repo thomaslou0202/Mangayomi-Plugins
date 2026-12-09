@@ -38,6 +38,10 @@ test('lists read lazy covers, skip duplicates and follow the pager; search and s
  const mirror=load(async()=>reply(list([1])),{domain:'18comic.ink'});await mirror.ext.getPopular(1);assert.equal(mirror.calls[0].url,'https://18comic.ink/albums?o=mv&page=1');assert.equal(mirror.calls[0].headers.Referer,'https://18comic.ink/');
  const bad=load(async()=>reply(list([1])),{domain:'evil.test'});await bad.ext.getPopular(1);assert.equal(bad.calls[0].url,base+'/albums?o=mv&page=1');
 });
+test('a search with no hits is empty, not the recommended albums under the notice',async()=>{
+ const none=`<div class="well well-sm">搜尋: 無此作品 查無A漫. 找不到相符的內容</div>${card(7)}${card(8)}`;
+ const r=await load(async()=>reply(none)).ext.search('無此作品',1,[]);assert.equal(r.list.length,0);assert.equal(r.hasNextPage,false);
+});
 test('detail reads the page once though the site repeats every block, and chapters keep reading order',async()=>{
  const d=await load(async()=>reply(album(1114751,3))).ext.getDetail(base+'/album/1114751/slug');
  assert.equal(d.name,'秘密教学 / 秘密の授業');assert.equal(d.author,'美娜讚');assert.deepEqual(Array.from(d.genre),['連載中','劇情']);assert.equal(d.status,0);assert.equal(d.description,'完整介紹');

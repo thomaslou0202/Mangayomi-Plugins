@@ -2,7 +2,7 @@
 const mangayomiSources = [{
     name: "禁漫天堂", id: 1827634465, lang: "zh", baseUrl: "https://18comic.vip", apiUrl: "",
     iconUrl: "https://18comic.vip/favicon.ico", typeSource: "single", itemType: 0, isManga: true,
-    sourceCodeLanguage: 1, version: "0.1.0", appMinVerReq: "0.9.9", pkgPath: "manga/src/zh/18comic.js",
+    sourceCodeLanguage: 1, version: "0.1.1", appMinVerReq: "0.9.9", pkgPath: "manga/src/zh/18comic.js",
     hasCloudflare: true, isNsfw: true,
     notes: "禁漫天堂（18comic）網頁版：熱門、最新、搜尋與排序、全部章節。站方切條打亂的圖片需要 App 0.9.95+159 或更新版本才能還原。遇到 Cloudflare 時依 App 提示在 WebView 驗證。"
 }];
@@ -55,6 +55,8 @@ class DefaultExtension extends MProvider {
     }
     async _list(path, page) {
         const {doc} = await this._doc(path), list = [], seen = new Set();
+        // No hits: the page still shows recommended albums under the notice.
+        if (/查無/.test(jmText(doc.select(".well-sm")[0]))) return {list, hasNextPage: false};
         for (const card of doc.select("div.p-b-15")) {
             const a = card.select("a[href^='/album/']")[0], img = a && a.select("img")[0], m = a && /^\/album\/(\d+)/.exec(a.attr("href"));
             if (!m || !img || seen.has(m[1])) continue;

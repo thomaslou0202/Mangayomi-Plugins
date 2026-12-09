@@ -7,7 +7,7 @@
     },
     {
       "path": "index.json",
-      "sha256": "0820ccc821346cdc839bfe788b28ae15a7fb0c0d7366e39fd3e8ced7452ec5ac"
+      "sha256": "3634d143a4756be604ebe5145aac3301e4fe08a622460b73bb3e717c143ae74d"
     },
     {
       "path": "javascript/anime/src/zh/anime1.js",
@@ -15,7 +15,7 @@
     },
     {
       "path": "javascript/manga/src/zh/18comic.js",
-      "sha256": "3f5d5e631026a24ad58d66ec3a89a5cf76f914342aa96dbc9bd028f9b549d69c"
+      "sha256": "d4f68d73d5399ac26e382868cda692fec2aba266ba67ba2f24d62d1b4fb5c10c"
     },
     {
       "path": "javascript/manga/src/zh/mangabz.js",
