@@ -86,5 +86,27 @@
     "additionalParams": "",
     "sourceCodeLanguage": 1,
     "notes": "nhentai 公開 API：熱門、最新、關鍵字搜尋（可用站方 tag:、artist:、parody:、language: 等語法），輸入編號可直接開啟本子。來源設定可切換預設語言（中文／日文／英文／全部）。"
+  },
+  {
+    "name": "禁漫天堂",
+    "id": 1827634465,
+    "baseUrl": "https://18comic.vip",
+    "lang": "zh",
+    "typeSource": "single",
+    "iconUrl": "https://18comic.vip/favicon.ico",
+    "dateFormat": "",
+    "dateFormatLocale": "",
+    "isNsfw": true,
+    "hasCloudflare": true,
+    "sourceCodeUrl": "https://raw.githubusercontent.com/thomaslou0202/Mangayomi-Plugins/main/javascript/manga/src/zh/18comic.js",
+    "apiUrl": "",
+    "version": "0.1.0",
+    "isManga": true,
+    "itemType": 0,
+    "isFullData": false,
+    "appMinVerReq": "0.9.9",
+    "additionalParams": "",
+    "sourceCodeLanguage": 1,
+    "notes": "禁漫天堂（18comic）網頁版：熱門、最新、搜尋與排序、全部章節。站方切條打亂的圖片需要 App 0.9.95+159 或更新版本才能還原。遇到 Cloudflare 時依 App 提示在 WebView 驗證。"
   }
 ]

@@ -7,11 +7,15 @@
     },
     {
       "path": "index.json",
-      "sha256": "80f72eecce671871752db34cc12b7d8dd5c75a0848b3d7e6885f7be05cef1bce"
+      "sha256": "5308d330a9e3effb7702cfbaa38765b8a421f84fee3a88cdecf3a65ed7fc9f29"
     },
     {
       "path": "javascript/anime/src/zh/anime1.js",
       "sha256": "001c0e27e2de1d9aa206ed979ebbcd6c0100cc1571cf0ef6f98ba3cc3bd2312c"
+    },
+    {
+      "path": "javascript/manga/src/zh/18comic.js",
+      "sha256": "3f5d5e631026a24ad58d66ec3a89a5cf76f914342aa96dbc9bd028f9b549d69c"
     },
     {
       "path": "javascript/manga/src/zh/mangabz.js",
