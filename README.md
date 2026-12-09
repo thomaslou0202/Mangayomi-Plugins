@@ -10,9 +10,11 @@
 | --- | --- | --- |
 | 漫畫人（測試版） | 0.1.1 | 熱門、最近更新、站方搜尋、完整網頁目錄、章節圖片、修正閱讀器覆蓋圖片來源網址造成的 403 |
 | Mangabz | 0.1.0 | 熱門、最新更新、中文搜尋、完整隱藏目錄、分批取得全部章節圖片 |
+| WEBTOON | 0.1.0 | LINE WEBTOON 繁體中文站：人氣排行、今日更新、原創與 CANVAS 搜尋、類型／星期／完結分類瀏覽、全部免費章節 |
 
 漫畫人的使用方式與驗證範圍見 [漫畫人說明](docs/manhuaren.md)。
 Mangabz 的使用方式、備份相容格式與驗證範圍見 [Mangabz 說明](docs/mangabz.md)。
+WEBTOON 的瀏覽方式與章節範圍見 [WEBTOON 說明](docs/webtoon.md)。
 
 ## 小說來源
 
@@ -51,7 +53,7 @@ Anime1 的使用方式與驗證範圍見 [Anime1 說明](docs/anime1.md)。
 https://raw.githubusercontent.com/thomaslou0202/Mangayomi-Plugins/main/index.json
 ```
 
-再到「瀏覽 → 漫畫擴充套件」，重新整理並顯示中文（zh），安裝「漫畫人（測試版）」或「Mangabz」。原本只加入小說／動畫清單的裝置，也要另外加入這個漫畫清單。
+再到「瀏覽 → 漫畫擴充套件」，重新整理並顯示中文（zh），安裝「漫畫人（測試版）」、「Mangabz」或「WEBTOON」。原本只加入小說／動畫清單的裝置，也要另外加入這個漫畫清單。
 
 在電腦與 Android 手機／平板，各自到 Mangayomi 的「更多 → 設定 → 瀏覽 → 小說套件庫／來源儲存庫」，新增以下網址：
 

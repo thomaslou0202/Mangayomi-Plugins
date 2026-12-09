@@ -42,5 +42,27 @@
     "additionalParams": "",
     "sourceCodeLanguage": 1,
     "notes": "支援熱門、最新、站方搜尋、隱藏章節目錄及網頁可讀圖片。沿用原站作品及章節 ID。網站驗證請在來源 WebView 完成。"
+  },
+  {
+    "name": "WEBTOON",
+    "id": 1827634463,
+    "baseUrl": "https://www.webtoons.com",
+    "lang": "zh",
+    "typeSource": "single",
+    "iconUrl": "https://webtoons-static.pstatic.net/image/favicon/favicon.ico",
+    "dateFormat": "",
+    "dateFormatLocale": "",
+    "isNsfw": false,
+    "hasCloudflare": false,
+    "sourceCodeUrl": "https://raw.githubusercontent.com/thomaslou0202/Mangayomi-Plugins/main/javascript/manga/src/zh/webtoon.js",
+    "apiUrl": "",
+    "version": "0.1.0",
+    "isManga": true,
+    "itemType": 0,
+    "isFullData": false,
+    "appMinVerReq": "0.9.9",
+    "additionalParams": "",
+    "sourceCodeLanguage": 1,
+    "notes": "LINE WEBTOON 繁體中文站：人氣排行、今日更新、原創與 CANVAS 搜尋、類型／星期／完結分類瀏覽、全部免費章節。需付費或快速看的章節不提供。"
   }
 ]
