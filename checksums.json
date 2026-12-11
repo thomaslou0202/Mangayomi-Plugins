@@ -3,15 +3,11 @@
   "files": [
     {
       "path": "anime_index.json",
-      "sha256": "8656f9e354fa906c7719ddace4036b77571022add2b6c5a52fc3680e94cf4440"
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
     },
     {
       "path": "index.json",
       "sha256": "3634d143a4756be604ebe5145aac3301e4fe08a622460b73bb3e717c143ae74d"
-    },
-    {
-      "path": "javascript/anime/src/zh/anime1.js",
-      "sha256": "001c0e27e2de1d9aa206ed979ebbcd6c0100cc1571cf0ef6f98ba3cc3bd2312c"
     },
     {
       "path": "javascript/manga/src/zh/18comic.js",
