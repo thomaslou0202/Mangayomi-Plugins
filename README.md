@@ -11,12 +11,12 @@
 | 漫畫人（測試版） | 0.1.1 | 熱門、最近更新、站方搜尋、完整網頁目錄、章節圖片、修正閱讀器覆蓋圖片來源網址造成的 403 |
 | Mangabz | 0.1.0 | 熱門、最新更新、中文搜尋、完整隱藏目錄、分批取得全部章節圖片 |
 | WEBTOON | 0.1.1 | LINE WEBTOON 繁體中文站：人氣排行、今日更新、原創與 CANVAS 搜尋、類型／星期／完結分類瀏覽、全部免費章節 |
-| nhentai | 0.1.0 | nhentai 公開 API（18 禁）：熱門、最新、關鍵字與站方語法搜尋、編號直達，可設定預設語言 |
-| 禁漫天堂 | 0.1.1 | 18comic 網頁版（18 禁）：熱門、最新、搜尋與排序、JM 編號直達、全部章節；打亂的圖片需 App 0.9.95+159 以上還原 |
+| 包子漫畫 | 0.1.0 | 繁體站：熱門、最新上架、搜尋、類型／地區／狀態分類、全部章節與章內分頁 |
+| MangaDex | 0.1.0 | 公開 API，只列有中文翻譯的作品：熱門、最新更新、搜尋與排序、全部中文章節（標示翻譯組），可選繁體／簡體 |
 
 漫畫人的使用方式與驗證範圍見 [漫畫人說明](docs/manhuaren.md)。
 Mangabz 的使用方式、備份相容格式與驗證範圍見 [Mangabz 說明](docs/mangabz.md)。
-WEBTOON 的瀏覽方式與章節範圍見 [WEBTOON 說明](docs/webtoon.md)；nhentai 見 [nhentai 說明](docs/nhentai.md)；禁漫天堂見 [禁漫天堂說明](docs/18comic.md)。
+WEBTOON 的瀏覽方式與章節範圍見 [WEBTOON 說明](docs/webtoon.md)；包子漫畫見 [包子漫畫說明](docs/baozimh.md)；MangaDex 見 [MangaDex 說明](docs/mangadex.md)。
 
 ## 小說來源
 
@@ -51,7 +51,7 @@ KadoKado 的登入與章節範圍說明見 [KadoKado 說明](docs/kadokado.md)�
 https://raw.githubusercontent.com/thomaslou0202/Mangayomi-Plugins/main/index.json
 ```
 
-再到「瀏覽 → 漫畫擴充套件」，重新整理並顯示中文（zh），安裝「漫畫人（測試版）」、「Mangabz」、「WEBTOON」、「nhentai」或「禁漫天堂」。原本只加入小說／動畫清單的裝置，也要另外加入這個漫畫清單。
+再到「瀏覽 → 漫畫擴充套件」，重新整理並顯示中文（zh），安裝「漫畫人（測試版）」、「Mangabz」、「WEBTOON」、「包子漫畫」或「MangaDex」。原本只加入小說／動畫清單的裝置，也要另外加入這個漫畫清單。
 
 在電腦與 Android 手機／平板，各自到 Mangayomi 的「更多 → 設定 → 瀏覽 → 小說套件庫／來源儲存庫」，新增以下網址：
 

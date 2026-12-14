@@ -7,15 +7,23 @@
     },
     {
       "path": "index.json",
-      "sha256": "3634d143a4756be604ebe5145aac3301e4fe08a622460b73bb3e717c143ae74d"
+      "sha256": "4b1e7c04a74c97adcbcabefbae8ba85aa948c25c29f2713feb4e867dd5274594"
     },
     {
       "path": "javascript/manga/src/zh/18comic.js",
       "sha256": "d4f68d73d5399ac26e382868cda692fec2aba266ba67ba2f24d62d1b4fb5c10c"
     },
     {
+      "path": "javascript/manga/src/zh/baozimh.js",
+      "sha256": "6b37f09a7ba3488fc3acf23741839a9cb3eb272864f7294ea3c5b785ba3eceb4"
+    },
+    {
       "path": "javascript/manga/src/zh/mangabz.js",
       "sha256": "88ea1d011afbc687ad5b513a5f0f769a74f982097e67000b99931f2ca84aed46"
+    },
+    {
+      "path": "javascript/manga/src/zh/mangadex.js",
+      "sha256": "25783a1d003604f55c4b3bc64bf5a6457fd93766a52966f2a2436560a37d7864"
     },
     {
       "path": "javascript/manga/src/zh/manhuaren.js",
